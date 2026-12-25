@@ -144,7 +144,7 @@ dataset/
 ```text
 @article{long2026rspnet,
   title={RSPNet: Towards Universal Lightweight Road Surface Perception Network},
-  author={Long, Yong and Deng, Zhaoxue and Hao, Bingsen and Liu, Guofang and Sun, Kaoyao and Zhao, Shuen},
+  author={Long, Yong and Deng, Zhaoxue and Hao, Bingsen and Liu, Guofang and Sun, Kangyao and Zhao, Shuen},
   journal={Expert Systems with Applications},
   pages={132831},
   year={2026},
